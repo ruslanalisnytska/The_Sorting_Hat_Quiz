@@ -6,17 +6,6 @@ Ravenclaw = 0
 Hufflepuff = 0
 Slytherin = 0
 
-#Q1 = int(input("\n\n Do you like Dawn or Dusk? "))
-#print ("\n1.Dawn", "\n2.Dusk")
-#if Q1 == 1:
-#    Gryffindor +=1
-#    Ravenclaw +=1
-#elif Q1 == 2:
-#    Hufflepuff +=1
-#    Slytherin +=1
-#else:
-#    print ("\nWrong input.")
-
 def Q1():
     global Gryffindor, Ravenclaw, Hufflepuff, Slytherin
 
